@@ -1,0 +1,24 @@
+name = "PlanarWords"
+version = "1.0.0"
+defaultTargets = ["PlanarWords"]
+[[lean_lib]]
+name = "PlanarWords"
+leanOptions = {autoImplicit = false}
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+[[lean_lib]]
+name = "PaperLib"
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "v4.36.0"
+[[require]]
+name = "cslib-frontier"
+git = "https://github.com/cslib-community/cslib-frontier.git"
+rev = "release-v4.36.0"
+[[require]]
+name = "cslib"
+git = "https://github.com/leanprover/cslib"
+rev = "v4.36.0"

@@ -1,0 +1,32 @@
+[
+  {
+    "order": "0123",
+    "face_signs": "+-+-",
+    "diamond_valid": true
+  },
+  {
+    "order": "0132",
+    "face_signs": "-++-",
+    "diamond_valid": true
+  },
+  {
+    "order": "0213",
+    "face_signs": "--++",
+    "diamond_valid": false
+  },
+  {
+    "order": "0231",
+    "face_signs": "+--+",
+    "diamond_valid": true
+  },
+  {
+    "order": "0312",
+    "face_signs": "++--",
+    "diamond_valid": false
+  },
+  {
+    "order": "0321",
+    "face_signs": "-+-+",
+    "diamond_valid": true
+  }
+]

@@ -1,0 +1,38 @@
+name = "PlanarWords"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+
+[[require]]
+name = "cslib-frontier"
+git = "https://github.com/cslib-community/cslib-frontier.git"
+rev = "3edaa3ebf95cb6efbcf06b44c874b0aa74d90b6c"
+
+[[require]]
+name = "cslib"
+git = "https://github.com/leanprover/cslib"
+rev = "22b39634cb3dc80d829683ad1f65c5680b722309"
+
+[[lean_lib]]
+name = "PaperLib"
+
+[[lean_lib]]
+name = "PlanarWords"
+leanOptions = {autoImplicit = false}
+
+[[lean_lib]]
+name = "Challenge"
+leanOptions = {autoImplicit = false}
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = {autoImplicit = false}

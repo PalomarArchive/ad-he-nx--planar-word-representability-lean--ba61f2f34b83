@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PW.sphere_iff",
+    "PW.Paper.block_partitions",
+    "PW.Paper.face_weights",
+    "PW.Paper.partition_obstructions"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

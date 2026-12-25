@@ -1,0 +1,58 @@
+[
+  {
+    "n": 3,
+    "graphs": 1,
+    "positive": 1,
+    "negative": 0,
+    "prescriptions": 2,
+    "realizable": 2
+  },
+  {
+    "n": 4,
+    "graphs": 3,
+    "positive": 3,
+    "negative": 0,
+    "prescriptions": 21,
+    "realizable": 9
+  },
+  {
+    "n": 5,
+    "graphs": 9,
+    "positive": 9,
+    "negative": 0,
+    "prescriptions": 200,
+    "realizable": 22
+  },
+  {
+    "n": 6,
+    "graphs": 44,
+    "positive": 43,
+    "negative": 1,
+    "prescriptions": 2843,
+    "realizable": 113
+  },
+  {
+    "n": 7,
+    "graphs": 294,
+    "positive": 277,
+    "negative": 17,
+    "prescriptions": 67223,
+    "realizable": 823
+  },
+  {
+    "n": 8,
+    "graphs": 2893,
+    "positive": 2653,
+    "negative": 240,
+    "prescriptions": 1929596,
+    "realizable": 8960
+  },
+  {
+    "n": 9,
+    "graphs": 36496,
+    "positive": 32286,
+    "negative": 4210,
+    "prescriptions": 72102694,
+    "realizable": 122084
+  }
+]

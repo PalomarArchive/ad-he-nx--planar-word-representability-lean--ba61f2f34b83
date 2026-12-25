@@ -1,0 +1,179 @@
+version: v0.4
+project:
+  name: A characterization of word-representable planar graphs by cyclic orders and partition inequalities
+  description: >-
+    A graph is word-representable if its vertices can be written in a word in
+    which two distinct letters alternate exactly when their vertices are
+    adjacent. For a finite simple planar graph, such a word exists precisely when
+    the triangles admit cyclic orders satisfying the following conditions. Triangles sharing an edge must agree along
+    it when their opposite vertices are nonadjacent, and the orders on each
+    four-clique must come from a single cyclic order. After splitting the graph
+    into blocks and cutting along separating triangles, the choices must also
+    satisfy partition and copartition inequalities on the nontriangular faces
+    of every terminal piece. The passing choices are precisely those realized
+    by semi-transitive orientations. A second characterization uses real face
+    weights and cycle bounds. For every integer t ≥ 3 there is a graph on
+    3t + 1 vertices with a prescription that passes every test with fewer than
+    t parts but misses the singleton copartition bound by one.
+  authors:
+    - Adam Henriksson
+  responsible_maintainers:
+    - Adam Henriksson
+  license: CC-BY-4.0
+classification:
+  arxiv:
+    - math.CO
+  msc2020:
+    - 05C62
+    - 05C10
+    - 05C20
+sources:
+  - title: A characterization of word-representable planar graphs by cyclic orders and partition inequalities
+    authors:
+      - Adam Henriksson
+    id: doi:10.5281/zenodo.25616837
+    location: paper.pdf
+    type: paper
+    relationship: formalizes
+    author_endorsement: participated
+    license: CC-BY-4.0
+    note: >-
+      The reference text is the revision dated 25 December 2026 in this
+      repository. The comparison covers the structural part of Theorem 1,
+      Corollary 7 and the obstruction in Theorem 8. The DOI identifies v2.
+  - title: Recognizing word-representable planar graphs by triangle orders and face partition
+    authors:
+      - Adam Henriksson
+    id: doi:10.5281/zenodo.24387519
+    location: https://zenodo.org/records/24387519
+    type: paper
+    relationship: background
+    author_endorsement: participated
+    license: CC-BY-4.0
+    note: First version, 20 November 2026.
+  - title: Semi-transitive orientations and word-representable graphs
+    authors:
+      - M. M. Halldórsson
+      - S. Kitaev
+      - A. Pyatkin
+    id: doi:10.1016/j.dam.2015.07.033
+    location: https://doi.org/10.1016/j.dam.2015.07.033
+    type: paper
+    relationship: background
+    note: The equivalence between words and semi-transitive orientations is proved in PaperLib.
+  - title: On the degrees of the vertices of a directed graph
+    authors:
+      - S. L. Hakimi
+    id: doi:10.1016/0016-0032(65)90340-6
+    location: https://doi.org/10.1016/0016-0032(65)90340-6
+    type: paper
+    relationship: background
+    note: Prescribed outdegrees in the dual multigraph. See PlanarWords/Hakimi.lean.
+  - title: Structures of polyhedra determined by submodular functions on crossing families
+    authors:
+      - S. Fujishige
+    id: doi:10.1007/BF02592217
+    location: https://doi.org/10.1007/BF02592217
+    type: paper
+    relationship: background
+    note: Appendix A proves the special integral feasibility result used in the partition test.
+  - title: Cycle lengths and graph orientations
+    authors:
+      - O. Pretzel
+      - D. Youngs
+    id: doi:10.1137/0403047
+    location: https://doi.org/10.1137/0403047
+    type: paper
+    relationship: background
+    note: Cycle imbalances in the discussion of Corollary 7.
+related_formalizations:
+  - id: https://zenodo.org/records/25616837
+    relationship: adapts
+    note: >-
+      The revised PlanarWords development accompanies the preprint. The input
+      archive, the few changes to its Lean sources and the new comparison
+      modules are documented in NOTICE.md and provenance/sources.tsv.
+  - id: https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib
+    relationship: builds-on
+    note: >-
+      Six Apache-2.0 files supply the word and digraph definitions and the
+      proof of the semi-transitive orientation characterization.
+  - id: https://github.com/ad-he-nx/word-representable-near-triangulations-lean
+    relationship: other
+    note: >-
+      The earlier project treats near-triangulations with four-cliques by a
+      diagonal system. The planar proof does not import that development.
+status:
+  scope: >-
+    Existence of a block decomposition, the word criterion, realization of
+    triangle signs and independence of the decomposition, the equivalent
+    descriptions of a spherical embedding, the face-weight criterion and the
+    unbounded number of parts required by the copartition test.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+automation:
+  methods:
+    - method: agent
+      models:
+        - GPT-6.2 Astra
+      framework: OpenAI
+      tool_setup: >-
+        GPT-6.2 Astra made the main contribution to the proof. AI tools also
+        assisted with the research, programming, Lean formalization and writing.
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: not tracked
+    - method: agent
+      models:
+        - GPT-6
+      framework: OpenAI Codex
+      tool_setup: >-
+        Manuscript revision and verification, preparation of the standalone
+        statements and their proofs from PlanarWords, compatibility edits,
+        dependency checks and submission documentation.
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: not tracked
+  spend_usd: not tracked
+fidelity:
+  divergences: >-
+    Planarity is expressed by vertex rotations and Euler's equality. Equivalence
+    with arbitrary topological drawings is outside the formalization.
+    The orientation in Theorem 1 is specified by injective ranks. In Theorem 8
+    the compared statement asserts existence and the exact copartition
+    deficit. The explicit construction, its reversal and the recognition
+    bounds of Theorem 1 are in the proof library. The separate finite census
+    does not enter the proof.
+review:
+  status: self-assessed
+  notes: >-
+    The four statements and proofs compile with Lean 4.36.0. Their transitive
+    axiom dependencies are propext, Classical.choice and Quot.sound. The
+    computational checks cover all 39,740 nonisomorphic simple 2-connected
+    planar graphs with three to nine vertices. There has been no independent
+    peer review.
+alignment:
+  namespace: PW
+  statements:
+    - source: Spherical embeddings used in Theorem 1 and Corollary 7
+      lean: PW.sphere_iff
+      module: PlanarWords.MapReverse
+      status: proved
+    - source: Theorem 1, block decomposition and characterization by triangle orders
+      lean: PW.Paper.block_partitions
+      module: Solution
+      status: proved
+    - source: Corollary 7, real weights on the faces of a plane graph
+      lean: PW.Paper.face_weights
+      module: Solution
+      status: proved
+    - source: Theorem 8, copartition obstruction for every integer t ≥ 3
+      lean: PW.Paper.partition_obstructions
+      module: Solution
+      status: proved
